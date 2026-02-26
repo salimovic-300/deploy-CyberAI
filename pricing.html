@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CyberAI — Tarifs & Abonnements | Salim Elghazoui</title>
+  <meta name="description"
+    content="Choisissez votre plan CyberAI. Plateforme de cybersécurité propulsée par l'IA — Par Salim Elghazoui, Dev & Solutions Digitales." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="css/pricing.css" />
+  <link rel="icon"
+    href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' fill='%230a0e1a'/><text y='.85em' font-size='72' x='14' fill='%2300ff88' font-family='monospace' font-weight='900'>S</text></svg>" />
+  <!-- PARTICLES.JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/tsparticles-preset-sea-anemone@2.12.0/tsparticles.preset.sea-anemone.bundle.min.js"></script>
+</head>
+
+<body>
+
+  <!-- PARTICLES BG -->
+  <div id="particles-bg" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;pointer-events:none;">
+  </div>
+
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- TOPBAR -->
+  <nav class="topbar">
+    <div class="tb-logo" onclick="window.location.href='index.html'">CYBER<span>AI</span></div>
+    <div class="tb-status">
+      <div class="tb-dot g"></div>SECURE
+    </div>
+    <div class="tb-nav">
+      <button class="tb-btn" onclick="window.location.href='index.html'">◈ DASHBOARD</button>
+      <button class="tb-btn active">💳 PRICING</button>
+    </div>
+    <div class="tb-right">
+      <div class="tb-user" onclick="window.location.href='index.html'">
+        <div class="tb-avatar">S</div>
+        <span class="tb-uname">@salim.dev</span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- MAIN -->
+  <div id="pricing-root" style="padding-top:52px">
+    <div id="page-content"></div>
+  </div>
+
+  <!-- PAYMENT MODAL -->
+  <div id="modal-root"></div>
+
+  <script src="js/pricing.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", (event) => {
+      if (typeof tsParticles !== 'undefined') {
+        tsParticles.load("particles-bg", {
+          preset: "seaAnemone",
+          background: { color: "transparent" },
+          particles: {
+            color: { value: ["#00ff88", "#00d4ff"] },
+            links: { color: "#00ff88", enable: true, opacity: 0.1 },
+            move: { speed: 0.6 },
+            size: { value: { min: 1, max: 2 } },
+            opacity: { value: 0.3 }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>

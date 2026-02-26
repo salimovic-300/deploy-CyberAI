@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>CyberAI — Salim Elghazoui | Security Research Platform</title>
+  <meta name="description"
+    content="Plateforme de recherche en cybersécurité animée par l'IA. Par Salim Elghazoui, Dev & Solutions Digitales." />
+  <meta name="author" content="Salim Elghazoui" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&family=Orbitron:wght@400;700;900&family=Rajdhani:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="icon" href="img/logo.svg" type="image/svg+xml" />
+  <!-- PARTICLES.JS -->
+  <script
+    src="https://cdn.jsdelivr.net/npm/tsparticles-preset-sea-anemone@2.12.0/tsparticles.preset.sea-anemone.bundle.min.js"></script>
+</head>
+
+<body>
+
+  <!-- BOOT SCREEN -->
+  <div id="boot" class="boot-screen">
+    <canvas id="boot-canvas"></canvas>
+    <div class="boot-center">
+      <div class="boot-hex"
+        style="border:none;background:transparent;box-shadow:none;display:flex;flex-direction:column;align-items:center;margin-bottom:20px;">
+        <object data="img/logo.svg" type="image/svg+xml" width="120" height="120"
+          style="filter: drop-shadow(0 0 15px rgba(0, 255, 136, 0.4)); pointer-events:none;"></object>
+      </div>
+      <div class="boot-brand" style="margin-top:10px;">&lt; S A L I M /&gt; <span>v3.0</span></div>
+      <div class="boot-sub" style="letter-spacing:4px;">D E V &nbsp;&amp;&nbsp; S O L U T I O N S</div>
+      <div class="boot-log" id="boot-log">
+        <div class="bl-line">► INITIALIZING SECURE KERNEL...</div>
+      </div>
+      <div class="boot-bar">
+        <div class="boot-fill" id="boot-fill"></div>
+      </div>
+      <div class="boot-pct" id="boot-pct">0%</div>
+    </div>
+  </div>
+
+  <!-- PARTICLES BG -->
+  <div id="particles-bg" style="position:fixed;top:0;left:0;width:100%;height:100%;z-index:-1;pointer-events:none;">
+  </div>
+
+  <!-- SCANLINES OVERLAY -->
+  <div class="scanlines" aria-hidden="true"></div>
+
+  <!-- ROOT -->
+  <div id="root"></div>
+
+  <script src="js/app.js"></script>
+  <script>
+    window.addEventListener("DOMContentLoaded", (event) => {
+      if (typeof tsParticles !== 'undefined') {
+        tsParticles.load("particles-bg", {
+          preset: "seaAnemone",
+          background: { color: "transparent" },
+          particles: {
+            color: { value: ["#00ff88", "#00d4ff"] },
+            links: { color: "#00ff88", enable: true, opacity: 0.1 },
+            move: { speed: 0.6 },
+            size: { value: { min: 1, max: 2 } },
+            opacity: { value: 0.3 }
+          }
+        });
+      }
+    });
+  </script>
+</body>
+
+</html>
